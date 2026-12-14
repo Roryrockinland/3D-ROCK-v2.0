@@ -1,4 +1,13 @@
-# 3D-ROCK v2.0 — Open-Source AI 3D Generator & PBR Showroom Studio
+<img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4" src="https://github.com/user-attachments/assets/35baa8b7-cff6-441e-a5ee-948095770969" /># 3D-ROCK v2.0 — Open-Source AI 3D Generator & PBR Showroom Studio
+
+<img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4" src="https://github.com/user-attachments/assets/5ee1a58c-cd92-4942-b676-5be1ea19e827" />
+<img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4(1)" src="https://github.com/user-attachments/assets/349a4f1f-772b-491b-b483-7397390a2129" />
+<img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4(2)" src="https://github.com/user-attachments/assets/603f8376-b7ae-4c14-a3af-276e35d6a53a" />
+
+
+## 3D-ROCK v2.0.0 — Initial Public Release (MIT)
+
+We are excited to launch **3D-ROCK v2.0**, a 100% MIT-licensed, open-source AI 3D Generator and Real-Time WebGL PBR Studio designed for every tier of hardware.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 [![React 18](https://img.shields.io/badge/React-18-61dafb.svg)](https://react.dev/)
@@ -70,6 +79,22 @@
 | **Low-End / CPU-Only Laptop (0GB VRAM)** | **TripoSR (CPU Thread-Guard)** or **Free Colab T4** | ~3–7 min *(CPU)* / ~15–30 sec *(Colab)* | Leaves 1 CPU core free so OS never hangs |
 
 ---
+
+3D-ROCK/
+├── src/
+│   ├── App.jsx                   # Complete 3D-ROCK v2.0 React + Three.js PBR Studio
+│   ├── main.jsx                  # React entry point
+│   └── index.css                 # Styling & Gemini Neon accent theme
+├── rock_manager.py               # Zero-dependency Hardware Scanner, Private Vault & AI Worker Manager
+├── 3D-ROCK_Free_T4_Colab.ipynb   # Free Google Colab T4 GPU cloud backend notebook
+├── start_windows.bat             # Windows one-click launcher
+├── start_unix.sh                 # macOS / Linux one-click launcher
+├── package.json                  # Frontend dependencies (MIT)
+├── vite.config.js                # Vite configuration
+├── index.html                    # HTML entry point
+├── .gitignore                    # Excludes node_modules/ and .rock_vault/
+├── LICENSE                       # MIT License
+└── README.md                     # Documentation
 
 ## License & Credits
 
