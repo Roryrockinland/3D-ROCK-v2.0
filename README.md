@@ -111,10 +111,9 @@ nvidia-smi
 Choose **Method A (Git Clone — Recommended)** or **Method B (Manual ZIP Download)**.
 
 #### Method A: Clone Using Git (Recommended)
-Replace `YOUR_USERNAME` with your GitHub username:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/3D-ROCK.git
+git clone https://github.com/Roryrockinland/3D-ROCK.git
 cd 3D-ROCK
 ```
 
