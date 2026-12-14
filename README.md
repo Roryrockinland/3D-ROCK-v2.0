@@ -1,4 +1,4 @@
-<img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4" src="https://github.com/user-attachments/assets/35baa8b7-cff6-441e-a5ee-948095770969" /># 3D-ROCK v2.0 — Open-Source AI 3D Generator & PBR Showroom Studio
+# 3D-ROCK v2.0 — Open-Source AI 3D Generator & PBR Showroom Studio
 
 <img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4" src="https://github.com/user-attachments/assets/5ee1a58c-cd92-4942-b676-5be1ea19e827" />
 <img width="2752" height="1536" alt="Gemini_Generated_Image_74l4o374l4o374l4(1)" src="https://github.com/user-attachments/assets/349a4f1f-772b-491b-b483-7397390a2129" />
