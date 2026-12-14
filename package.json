@@ -1,0 +1,24 @@
+{
+  "name": "3d-rock-studio",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "3D-ROCK v2.0 — Open-Source AI 3D Generator (SDXL-Turbo Text-to-3D + Multi-View) & WebGL PBR Showroom Studio with Hardware Auto-Detect & Isolated Private Vault. Developer & System Architect by Rory Prayana and powered by Gemini Neon.",
+  "author": "Rory Prayana (RORYROCKINLAND)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173 --host",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
