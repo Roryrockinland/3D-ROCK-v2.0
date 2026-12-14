@@ -114,7 +114,7 @@ Choose **Method A (Git Clone — Recommended)** or **Method B (Manual ZIP Downlo
 
 ```bash
 git clone https://github.com/Roryrockinland/3D-ROCK-v2.0.git
-cd 3D-ROCK
+cd 3D-ROCK-v2.0-Studio
 ```
 
 #### Method B: Download ZIP Manually from GitHub
@@ -122,7 +122,7 @@ cd 3D-ROCK
 2. Extract the `.zip` archive to a clean folder path **without spaces or special characters** (for example: `D:\Projects\3D-ROCK` on Windows or `~/Projects/3D-ROCK` on macOS/Linux).
 3. Open a terminal inside the extracted folder:
    ```bash
-   cd D:\Projects\3D-ROCK
+   cd D:\Projects\3D-ROCK-v2.0-Studio
    ```
 
 ---
