@@ -113,7 +113,7 @@ Choose **Method A (Git Clone — Recommended)** or **Method B (Manual ZIP Downlo
 #### Method A: Clone Using Git (Recommended)
 
 ```bash
-git clone https://github.com/Roryrockinland/3D-ROCK.git
+git clone https://github.com/Roryrockinland/3D-ROCK-v2.0.git
 cd 3D-ROCK
 ```
 
