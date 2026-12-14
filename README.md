@@ -80,21 +80,14 @@ We are excited to launch **3D-ROCK v2.0**, a 100% MIT-licensed, open-source AI 3
 
 ---
 
-3D-ROCK/
-├── src/
-│   ├── App.jsx                   # Complete 3D-ROCK v2.0 React + Three.js PBR Studio
-│   ├── main.jsx                  # React entry point
-│   └── index.css                 # Styling & Gemini Neon accent theme
-├── rock_manager.py               # Zero-dependency Hardware Scanner, Private Vault & AI Worker Manager
-├── 3D-ROCK_Free_T4_Colab.ipynb   # Free Google Colab T4 GPU cloud backend notebook
-├── start_windows.bat             # Windows one-click launcher
-├── start_unix.sh                 # macOS / Linux one-click launcher
-├── package.json                  # Frontend dependencies (MIT)
-├── vite.config.js                # Vite configuration
-├── index.html                    # HTML entry point
-├── .gitignore                    # Excludes node_modules/ and .rock_vault/
-├── LICENSE                       # MIT License
-└── README.md                     # Documentation
+* We are excited to launch **3D-ROCK v2.0**, a 100% MIT-licensed, open-source AI 3D Generator and Real-Time WebGL PBR Studio designed for every tier of hardware.
+### Highlights
+- **2-Stage SDXL-Turbo Text-to-3D** with live concept preview and strict GPU VRAM flushing.
+- **6-Angle Multi-View Image-to-3D** with automatic `rembg` background cutout and floor grounding.
+- **Automatic Hardware Scanner & 4-Engine Private Vault (`.rock_vault/`)** supporting **TripoSR**, **Hunyuan3D-2mini (`mmgp`)**, **TripoSG**, and **Microsoft TRELLIS**.
+- **Generation Timeout Guard & Live 4-Stage Stopwatch** with clean subprocess-tree cancellation.
+- **Real-Time WebGL PBR Showroom** featuring 5 procedural 360° HDRIs, `UnrealBloomPass`, per-node PBR editing, and `.GLB` / `.OBJ` / `.PNG` exports.
+- **Low-End PC Friendly:** Built-in CPU Thread-Guard + bundled **Free Google Colab T4 GPU Notebook**.
 
 ## License & Credits
 
@@ -104,3 +97,4 @@ Licensed under the **MIT License** (100% free from GPL copyleft).
   * Instagram: [@roryrockinland](https://instagram.com/roryrockinland)
   * Email: [roryjnr181@gmail.com](mailto:roryjnr181@gmail.com)
 * **AI Architecture & Engineering:** Powered by **Gemini Neon**
+*Developer & System Architect by **Rory Prayana** and powered by **Gemini Neon**.*
